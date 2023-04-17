@@ -1,0 +1,1 @@
+https://www.wix.com/app-market/weglot-translate
